@@ -1,4 +1,4 @@
-import './globals.css';
+import './global.css';
 import BottomNav from '../components/BottomNav';
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
